@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: myrepochat
+  datasource:
+    url: jdbc:postgresql://localhost:5432/myrepochat
+    username: varun
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
