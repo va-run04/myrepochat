@@ -1,4 +1,4 @@
-package com.varun.myrepochat;
+package com.varun.myrepochat.entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

@@ -1,4 +1,4 @@
-package com.varun.myrepochat;
+package com.varun.myrepochat.controller;
 
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.web.bind.annotation.GetMapping;
